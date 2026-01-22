@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>TekG DMX</title>
+    <!-- stylesheet link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- javascript function link -->
+    <script src="javascript/function.js" type="text/javascript"></script>
+</head>
+<body>
+    <!-- Login page starts here -->
+    <div class="layout-container">
+        <div class="main-container" style="height: 1000px">
+            <div class="company-logo1"></div>
+            <button id="logout-button" class="btn btn-primary btn-logout" onclick="handleLogout()" style="display: none;">Logout</button>
+            <div id="loading-overlay">
+                <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Loading...</span>
+                </div>
+            </div>
+            
+            <!-- Login container -->
+            <div class="container-box" id="container-id">
+                <h1>TekG DMX</h1>
+                <div id="login-container">
+                    <h2 style="text-align: center;">Log In</h2>
+                    <form name="my-form" method="" action="" onsubmit="handleLogin(event)">
+                        <div class="mb-3 text-field">
+                            <label for="username" class="form-label">Username</label>
+                            <input type="text" placeholder="Enter your registered username" class="form-control" id="username" required>
+                        </div>
+                        <div class="mb-3 text-field">
+                            <label for="password" class="form-label">Password</label>
+                            <input type="password" placeholder="Enter your password" class="form-control" id="password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">SIGN IN</button>
+                        <div id="login-error-message" class="alert alert-danger mt-3" role="alert" style="display: none;">Invalid username or password.</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Login page ends here -->
+</body>
+</html>
